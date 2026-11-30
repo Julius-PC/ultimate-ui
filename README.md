@@ -144,22 +144,22 @@ tracks both halves: how recently each project was committed to, and when a
 person last checked that the entry still describes it accurately.
 
 <!-- freshness-table:start -->
-Last checked 2026-11-23. ⚠️ marks an upstream with no commits in a year, or an entry not reviewed in 180 days.
+Last checked 2026-11-30. ⚠️ marks an upstream with no commits in a year, or an entry not reviewed in 180 days.
 
 | Source | Last upstream commit | Age when checked | Latest release | Last reviewed | Stars |
 | --- | --- | --- | --- | --- | --- |
-| [Impeccable](https://github.com/pbakaus/impeccable) | 2026-11-23 | same day | `loop-v0.2.2` | 2026-11-20 | 115,481 |
-| [Storybook](https://github.com/storybookjs/storybook) | 2026-11-23 | same day | `v10.6.8` | 2026-09-16 | 91,696 |
-| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | 2026-11-23 | same day | `v0.46.0` | 2026-09-16 | 148,269 |
-| [Material UI](https://github.com/mui/material-ui) | 2026-11-23 | same day | `v9.6.0` | 2026-09-16 | 99,391 |
-| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 2026-11-23 | same day | `v2.15.0` | 2026-09-16 | 153,194 |
-| [UI SDK](https://github.com/vercel-labs/ui) | 2026-11-23 | same day | — | 2026-11-20 | 6,702 |
-| [Ant Design](https://github.com/ant-design/ant-design) | 2026-11-23 | same day | `6.7.2` | 2026-09-16 | 100,358 |
-| [shadcn/ui](https://github.com/shadcn-ui/ui) | 2026-11-23 | same day | `shadcn@4.23.0` | 2026-09-16 | 128,847 |
-| [Playwright CLI](https://github.com/microsoft/playwright-cli) | 2026-11-18 | 4 days | `v0.1.25` | 2026-11-20 | 15,405 |
-| [Skills For Designers and Engineers](https://github.com/emilkowalski/skills) | 2026-11-15 | 7 days | — | 2026-11-20 | 59,042 |
-| [Awesome DESIGN.md](https://github.com/voltagent/awesome-design-md) | 2026-10-28 | 25 days | — | 2026-09-16 | 128,754 |
-| [Design Resources For Developers](https://github.com/bradtraversy/design-resources-for-developers) | 2026-10-18 | 35 days | — | 2026-09-16 | 67,444 |
+| [UI SDK](https://github.com/vercel-labs/ui) | 2026-11-30 | same day | — | 2026-11-20 | 8,118 |
+| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | 2026-11-30 | same day | `v0.46.0` | 2026-09-16 | 149,358 |
+| [Impeccable](https://github.com/pbakaus/impeccable) | 2026-11-30 | same day | `skill-v4.12.0` | 2026-11-20 | 119,450 |
+| [Storybook](https://github.com/storybookjs/storybook) | 2026-11-30 | same day | `v10.6.9` | 2026-09-16 | 91,796 |
+| [Ant Design](https://github.com/ant-design/ant-design) | 2026-11-30 | same day | `6.7.2` | 2026-09-16 | 100,440 |
+| [Material UI](https://github.com/mui/material-ui) | 2026-11-30 | same day | `v9.6.0` | 2026-09-16 | 99,425 |
+| [shadcn/ui](https://github.com/shadcn-ui/ui) | 2026-11-30 | same day | `shadcn@4.23.1` | 2026-09-16 | 129,529 |
+| [Playwright CLI](https://github.com/microsoft/playwright-cli) | 2026-11-30 | same day | `v0.1.25` | 2026-11-20 | 15,565 |
+| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 2026-11-30 | same day | `v2.15.0` | 2026-09-16 | 156,294 |
+| [Skills For Designers and Engineers](https://github.com/emilkowalski/skills) | 2026-11-29 | same day | — | 2026-11-20 | 61,459 |
+| [Design Resources For Developers](https://github.com/bradtraversy/design-resources-for-developers) | 2026-11-26 | 4 days | — | 2026-09-16 | 67,509 |
+| [Awesome DESIGN.md](https://github.com/voltagent/awesome-design-md) | 2026-10-28 | 32 days | — | 2026-09-16 | 129,966 |
 <!-- freshness-table:end -->
 
 Refresh it yourself — this rewrites the `upstream` block in every source file:

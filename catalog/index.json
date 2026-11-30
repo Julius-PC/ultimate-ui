@@ -457,16 +457,16 @@
         "Bundle size on a small public site is a hard constraint."
       ],
       "metrics": {
-        "stars": 100358,
-        "checked": "2026-11-23"
+        "stars": 100440,
+        "checked": "2026-11-30"
       },
       "upstream": {
-        "last_commit": "2026-11-23T09:17:17Z",
+        "last_commit": "2026-11-30T17:24:39Z",
         "default_branch": "master",
         "archived": false,
-        "open_issues": 1153,
+        "open_issues": 1156,
         "latest_release": "6.7.2",
-        "checked": "2026-11-23"
+        "checked": "2026-11-30"
       },
       "review": {
         "date": "2026-09-16",
@@ -557,8 +557,8 @@
         }
       ],
       "metrics": {
-        "stars": 128754,
-        "checked": "2026-11-23"
+        "stars": 129966,
+        "checked": "2026-11-30"
       },
       "upstream": {
         "last_commit": "2026-10-28T15:45:40Z",
@@ -566,7 +566,7 @@
         "archived": false,
         "open_issues": 304,
         "latest_release": null,
-        "checked": "2026-11-23"
+        "checked": "2026-11-30"
       },
       "watch": {
         "paths": [
@@ -724,16 +724,16 @@
         "The output would ship where the GPL-3.0 license or an individual model’s terms are a problem. Model weights carry their own licenses, separate from ComfyUI’s."
       ],
       "metrics": {
-        "stars": 148269,
-        "checked": "2026-11-23"
+        "stars": 149358,
+        "checked": "2026-11-30"
       },
       "upstream": {
-        "last_commit": "2026-11-23T16:35:28Z",
+        "last_commit": "2026-11-30T18:23:13Z",
         "default_branch": "master",
         "archived": false,
-        "open_issues": 5623,
+        "open_issues": 5684,
         "latest_release": "v0.46.0",
-        "checked": "2026-11-23"
+        "checked": "2026-11-30"
       },
       "review": {
         "date": "2026-09-16",
@@ -807,16 +807,16 @@
         }
       ],
       "metrics": {
-        "stars": 67444,
-        "checked": "2026-11-23"
+        "stars": 67509,
+        "checked": "2026-11-30"
       },
       "upstream": {
-        "last_commit": "2026-10-18T12:50:03Z",
+        "last_commit": "2026-11-26T10:54:48Z",
         "default_branch": "master",
         "archived": false,
         "open_issues": 5,
         "latest_release": null,
-        "checked": "2026-11-23"
+        "checked": "2026-11-30"
       },
       "watch": {
         "headings": [
@@ -1023,16 +1023,16 @@
         }
       ],
       "metrics": {
-        "stars": 59042,
-        "checked": "2026-11-23"
+        "stars": 61459,
+        "checked": "2026-11-30"
       },
       "upstream": {
-        "last_commit": "2026-11-15T12:42:50Z",
+        "last_commit": "2026-11-29T17:58:00Z",
         "default_branch": "main",
         "archived": false,
-        "open_issues": 3,
+        "open_issues": 4,
         "latest_release": null,
-        "checked": "2026-11-23"
+        "checked": "2026-11-30"
       },
       "watch": {
         "paths": [
@@ -1191,16 +1191,16 @@
         }
       ],
       "metrics": {
-        "stars": 115481,
-        "checked": "2026-11-23"
+        "stars": 119450,
+        "checked": "2026-11-30"
       },
       "upstream": {
-        "last_commit": "2026-11-23T17:09:28Z",
+        "last_commit": "2026-11-30T18:20:38Z",
         "default_branch": "main",
         "archived": false,
-        "open_issues": 71,
-        "latest_release": "loop-v0.2.2",
-        "checked": "2026-11-23"
+        "open_issues": 90,
+        "latest_release": "skill-v4.12.0",
+        "checked": "2026-11-30"
       },
       "review": {
         "date": "2026-11-20",
@@ -1286,16 +1286,16 @@
         "You are counting on advanced data-grid or date-picker features being free. Those live in MUI X, a separate product: its MIT versions are free forever, but the advanced features need a Pro or Premium commercial license. Check the tier before promising a feature."
       ],
       "metrics": {
-        "stars": 99391,
-        "checked": "2026-11-23"
+        "stars": 99425,
+        "checked": "2026-11-30"
       },
       "upstream": {
-        "last_commit": "2026-11-23T16:14:17Z",
+        "last_commit": "2026-11-30T17:15:04Z",
         "default_branch": "master",
         "archived": false,
-        "open_issues": 1515,
+        "open_issues": 1501,
         "latest_release": "v9.6.0",
-        "checked": "2026-11-23"
+        "checked": "2026-11-30"
       },
       "review": {
         "date": "2026-09-16",
@@ -1362,16 +1362,16 @@
         "You need pixel-diff visual regression across commits. This takes screenshots; it does not compare them for you."
       ],
       "metrics": {
-        "stars": 15405,
-        "checked": "2026-11-23"
+        "stars": 15565,
+        "checked": "2026-11-30"
       },
       "upstream": {
-        "last_commit": "2026-11-18T18:50:52Z",
+        "last_commit": "2026-11-30T10:49:41Z",
         "default_branch": "main",
         "archived": false,
-        "open_issues": 3,
+        "open_issues": 0,
         "latest_release": "v0.1.25",
-        "checked": "2026-11-23"
+        "checked": "2026-11-30"
       },
       "review": {
         "date": "2026-11-20",
@@ -1477,16 +1477,16 @@
         "The team wants a batteries-included library it never has to maintain; here the code becomes yours."
       ],
       "metrics": {
-        "stars": 128847,
-        "checked": "2026-11-23"
+        "stars": 129529,
+        "checked": "2026-11-30"
       },
       "upstream": {
-        "last_commit": "2026-11-23T06:28:25Z",
+        "last_commit": "2026-11-30T12:42:44Z",
         "default_branch": "main",
         "archived": false,
-        "open_issues": 1759,
-        "latest_release": "shadcn@4.23.0",
-        "checked": "2026-11-23"
+        "open_issues": 1744,
+        "latest_release": "shadcn@4.23.1",
+        "checked": "2026-11-30"
       },
       "review": {
         "date": "2026-09-16",
@@ -1601,16 +1601,16 @@
         }
       ],
       "metrics": {
-        "stars": 91696,
-        "checked": "2026-11-23"
+        "stars": 91796,
+        "checked": "2026-11-30"
       },
       "upstream": {
-        "last_commit": "2026-11-23T17:00:06Z",
+        "last_commit": "2026-11-30T18:19:47Z",
         "default_branch": "next",
         "archived": false,
-        "open_issues": 1897,
-        "latest_release": "v10.6.8",
-        "checked": "2026-11-23"
+        "open_issues": 1865,
+        "latest_release": "v10.6.9",
+        "checked": "2026-11-30"
       },
       "review": {
         "date": "2026-09-16",
@@ -1694,16 +1694,16 @@
         "The project already uses a mature headless library well - switching costs more than it buys while this is in beta."
       ],
       "metrics": {
-        "stars": 6702,
-        "checked": "2026-11-23"
+        "stars": 8118,
+        "checked": "2026-11-30"
       },
       "upstream": {
-        "last_commit": "2026-11-23T15:51:56Z",
+        "last_commit": "2026-11-30T18:27:34Z",
         "default_branch": "main",
         "archived": false,
-        "open_issues": 128,
+        "open_issues": 195,
         "latest_release": null,
-        "checked": "2026-11-23"
+        "checked": "2026-11-30"
       },
       "watch": {
         "paths": [
@@ -1834,16 +1834,16 @@
         }
       ],
       "metrics": {
-        "stars": 153194,
-        "checked": "2026-11-23"
+        "stars": 156294,
+        "checked": "2026-11-30"
       },
       "upstream": {
-        "last_commit": "2026-11-23T16:06:28Z",
+        "last_commit": "2026-11-30T07:04:38Z",
         "default_branch": "main",
         "archived": false,
-        "open_issues": 87,
+        "open_issues": 90,
         "latest_release": "v2.15.0",
-        "checked": "2026-11-23"
+        "checked": "2026-11-30"
       },
       "watch": {
         "paths": [

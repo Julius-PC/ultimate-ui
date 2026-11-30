@@ -76,8 +76,8 @@
     }
   ],
   "metrics": {
-    "stars": 128754,
-    "checked": "2026-11-23"
+    "stars": 129966,
+    "checked": "2026-11-30"
   },
   "upstream": {
     "last_commit": "2026-10-28T15:45:40Z",
@@ -85,7 +85,7 @@
     "archived": false,
     "open_issues": 304,
     "latest_release": null,
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
   },
   "watch": {
     "paths": [

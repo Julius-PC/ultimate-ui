@@ -116,16 +116,16 @@
     }
   ],
   "metrics": {
-    "stars": 115481,
-    "checked": "2026-11-23"
+    "stars": 119450,
+    "checked": "2026-11-30"
   },
   "upstream": {
-    "last_commit": "2026-11-23T17:09:28Z",
+    "last_commit": "2026-11-30T18:20:38Z",
     "default_branch": "main",
     "archived": false,
-    "open_issues": 71,
-    "latest_release": "loop-v0.2.2",
-    "checked": "2026-11-23"
+    "open_issues": 90,
+    "latest_release": "skill-v4.12.0",
+    "checked": "2026-11-30"
   },
   "review": {
     "date": "2026-11-20",
