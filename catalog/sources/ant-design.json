@@ -73,16 +73,16 @@
     "Bundle size on a small public site is a hard constraint."
   ],
   "metrics": {
-    "stars": 100440,
-    "checked": "2026-11-30"
+    "stars": 100511,
+    "checked": "2026-12-07"
   },
   "upstream": {
-    "last_commit": "2026-11-30T17:24:39Z",
+    "last_commit": "2026-12-07T09:11:55Z",
     "default_branch": "master",
     "archived": false,
-    "open_issues": 1156,
-    "latest_release": "6.7.2",
-    "checked": "2026-11-30"
+    "open_issues": 1185,
+    "latest_release": "6.7.3",
+    "checked": "2026-12-07"
   },
   "review": {
     "date": "2026-09-16",

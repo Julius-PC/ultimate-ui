@@ -100,16 +100,16 @@
     }
   ],
   "metrics": {
-    "stars": 91796,
-    "checked": "2026-11-30"
+    "stars": 91916,
+    "checked": "2026-12-07"
   },
   "upstream": {
-    "last_commit": "2026-11-30T18:19:47Z",
+    "last_commit": "2026-12-07T18:31:28Z",
     "default_branch": "next",
     "archived": false,
-    "open_issues": 1865,
-    "latest_release": "v10.6.9",
-    "checked": "2026-11-30"
+    "open_issues": 1906,
+    "latest_release": "v11.0.3",
+    "checked": "2026-12-07"
   },
   "review": {
     "date": "2026-09-16",

@@ -60,16 +60,16 @@
     "The output would ship where the GPL-3.0 license or an individual model’s terms are a problem. Model weights carry their own licenses, separate from ComfyUI’s."
   ],
   "metrics": {
-    "stars": 149358,
-    "checked": "2026-11-30"
+    "stars": 150361,
+    "checked": "2026-12-07"
   },
   "upstream": {
-    "last_commit": "2026-11-30T18:23:13Z",
+    "last_commit": "2026-12-07T18:04:40Z",
     "default_branch": "master",
     "archived": false,
-    "open_issues": 5684,
-    "latest_release": "v0.46.0",
-    "checked": "2026-11-30"
+    "open_issues": 5784,
+    "latest_release": "v0.47.0",
+    "checked": "2026-12-07"
   },
   "review": {
     "date": "2026-09-16",
