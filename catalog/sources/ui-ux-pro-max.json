@@ -106,16 +106,16 @@
     }
   ],
   "metrics": {
-    "stars": 160398,
-    "checked": "2026-12-07"
+    "stars": 163769,
+    "checked": "2026-12-15"
   },
   "upstream": {
-    "last_commit": "2026-12-07T13:04:45Z",
+    "last_commit": "2026-12-14T19:05:51Z",
     "default_branch": "main",
     "archived": false,
-    "open_issues": 90,
+    "open_issues": 89,
     "latest_release": "v2.15.0",
-    "checked": "2026-12-07"
+    "checked": "2026-12-15"
   },
   "watch": {
     "paths": [

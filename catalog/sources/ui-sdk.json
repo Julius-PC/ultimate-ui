@@ -69,16 +69,16 @@
     "The project already uses a mature headless library well - switching costs more than it buys while this is in beta."
   ],
   "metrics": {
-    "stars": 8730,
-    "checked": "2026-12-07"
+    "stars": 9037,
+    "checked": "2026-12-15"
   },
   "upstream": {
-    "last_commit": "2026-12-07T18:32:55Z",
+    "last_commit": "2026-12-14T16:15:01Z",
     "default_branch": "main",
     "archived": false,
-    "open_issues": 204,
+    "open_issues": 254,
     "latest_release": null,
-    "checked": "2026-12-07"
+    "checked": "2026-12-15"
   },
   "watch": {
     "paths": [

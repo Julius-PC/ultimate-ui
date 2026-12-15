@@ -116,16 +116,16 @@
     }
   ],
   "metrics": {
-    "stars": 123464,
-    "checked": "2026-12-07"
+    "stars": 126568,
+    "checked": "2026-12-15"
   },
   "upstream": {
-    "last_commit": "2026-12-07T18:18:21Z",
+    "last_commit": "2026-12-15T00:28:38Z",
     "default_branch": "main",
     "archived": false,
-    "open_issues": 82,
-    "latest_release": "engine-v0.1.38",
-    "checked": "2026-12-07"
+    "open_issues": 80,
+    "latest_release": "engine-v0.1.51",
+    "checked": "2026-12-15"
   },
   "review": {
     "date": "2026-11-20",
